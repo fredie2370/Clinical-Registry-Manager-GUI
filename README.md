@@ -1,9 +1,9 @@
 # Sistema de Gestión de Expedientes - Detección de Diabetes
 
-## 📋 Descripción
+## Descripción
 Programa con interfaz gráfica (GUI) para registrar expedientes médicos y verificar automáticamente si los pacientes tienen diabetes mediante cotejo con una base de datos maestra.
 
-## ✨ Características Principales
+##  Características Principales
 
 ### 1. Gestión de Bases de Datos
 - **Carga de Lista de Diabetes**: Importa archivo Excel con expedientes de pacientes diabéticos
@@ -22,7 +22,7 @@ Programa con interfaz gráfica (GUI) para registrar expedientes médicos y verif
 - **Exportación de reportes**: Genera reportes en Excel con estadísticas
 - **Re-cotejo automático**: Actualiza automáticamente expedientes cuando se actualiza la lista maestra
 
-## 🚀 Instalación
+## Instalación
 
 ### Requisitos Previos
 - Python 3.7 o superior
@@ -40,7 +40,7 @@ pip install pandas openpyxl
 pip3 install pandas openpyxl
 ```
 
-## 📖 Guía de Uso
+## Guía de Uso
 
 ### 1. Iniciar el Programa
 Ejecuta el programa con:
@@ -130,7 +130,7 @@ Usa esta función cuando actualices la lista maestra de diabetes:
     - Distribución de diabetes
 - Opción de exportar como CSV
 
-## 📊 Estructura de la Base de Trabajo
+##  Estructura de la Base de Trabajo
 
 El archivo Excel generado contiene las siguientes columnas:
 
@@ -142,7 +142,7 @@ El archivo Excel generado contiene las siguientes columnas:
 | Con diabetes/Sin diabetes | Estado de diabetes del paciente |
 | Fecha de registro | Timestamp del registro |
 
-## 🎯 Casos de Uso Comunes
+##  Casos de Uso Comunes
 
 ### Escenario 1: Registro Diario de Expedientes
 1. Abrir programa
@@ -166,7 +166,7 @@ El archivo Excel generado contiene las siguientes columnas:
 4. Usar "Buscar Expediente" para casos específicos
 5. Exportar reporte para análisis externo
 
-## 🔧 Solución de Problemas
+##  Solución de Problemas
 
 ### Error: "Debe cargar la lista de diabetes primero"
 **Solución**: Haz clic en "Cargar Lista" y selecciona el archivo correcto
@@ -185,28 +185,28 @@ El archivo Excel generado contiene las siguientes columnas:
 2. Confirma que los expedientes estén en la columna B, fila 3+
 3. Usa "Actualizar y Re-cotejar" después de actualizar el archivo
 
-## 📝 Notas Importantes
+##  Notas Importantes
 
 1. **Formato de Expedientes**: El programa maneja números con o sin decimales
 2. **Expedientes Múltiples**: Reconoce formato "12345 / 67890"
 3. **Backup**: Se recomienda hacer copias de seguridad de las bases periódicamente
 4. **Actualización**: Los cambios se guardan automáticamente al registrar
 
-## 🔒 Seguridad de Datos
+##  Seguridad de Datos
 
 - Los datos se guardan localmente en tu equipo
 - No se envía información a servidores externos
 - Realiza backups regulares de tus archivos Excel
 - Usa rutas accesibles y con permisos de escritura
 
-## 📞 Soporte
+##  Soporte
 
 Para reportar problemas o sugerencias:
 - Revisa este README
 - Verifica los mensajes en el área de "Información y Estado"
 - Consulta el código fuente para detalles técnicos
 
-## 📄 Licencia
+##  Licencia
 
 Este programa es de uso libre para fines académicos y de investigación.
 
